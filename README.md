@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://rafiprofile.my.id">
+  <a href="https://wisnurafi.my.id">
     <img alt="wisnu — operation tree" width="880" src="assets/promo/wisnu-terminal.gif" />
   </a>
 </p>
